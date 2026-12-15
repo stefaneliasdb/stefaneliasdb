@@ -1,16 +1,36 @@
-## Hi there 👋
+# `Stefán Elías Davíðsson Berman`
 
-<!--
-**stefaneliasdb/stefaneliasdb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Stefan%20Berman-0077B5?style=flat-square)](https://www.linkedin.com/in/stefanberman/)
 
-Here are some ideas to get you started:
+## `Education`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[University of Toronto](https://www.utoronto.ca/)**: Mathematics
+  - Academic All-Canadian
+  - Icelandic Mathematical Society Award
+  - $8,000 Entrance Scholarship
+
+## `Experience`
+
+- **[University of Toronto — Department of Computer Science](https://web.cs.toronto.edu/)** | *Incoming Software Developer, [MemoryViz](https://github.com/david-yz-liu/memory-viz)*
+  - [January 2027, April 2027]
+
+- **[RBC](https://www.rbc.com/)** | *Summer Associate, Leveraged Finance*
+  - [May 2026, August 2026]
+
+## `Leadership & Athletics`
+
+- **University of Toronto Mathematics Union** | *Vice President*
+  - UofT's largest course union
+  - Course union of the year (2025-26)
+- **[World Aquatics Swimming World Cup](https://www.worldaquatics.com/athletes/1226508/stefan-elias-davidsson)** | *Competitor*
+  - October 2025 · 50m, 100m & 200m Freestyle
+- **[University of Toronto Varsity Blues](https://varsityblues.ca/)** | *Former Varsity Swimmer*
+
+## `Tools`
+
+![Java](https://img.shields.io/badge/Java-1C3557?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1C3557?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-1C3557?style=flat-square&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-1C3557?style=flat-square&logo=git&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-1C3557?style=flat-square&logo=apachemaven&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit-1C3557?style=flat-square&logo=junit5&logoColor=white)
