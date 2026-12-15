@@ -4,17 +4,17 @@
 
 ## `Education`
 
-- **[University of Toronto](https://www.utoronto.ca/)**: Mathematics
+- **[University of Toronto](https://www.utoronto.ca/)**: Honours B.Sc., Mathematics
   - Academic All-Canadian
   - Icelandic Mathematical Society Award
   - $8,000 Entrance Scholarship
 
 ## `Experience`
 
-- **[University of Toronto — Department of Computer Science](https://web.cs.toronto.edu/)** | *Incoming Software Developer, [MemoryViz](https://github.com/david-yz-liu/memory-viz)*
+- **[University of Toronto — Department of Computer Science](https://web.cs.toronto.edu/)** | *[Incoming Software Developer, [MemoryViz](https://github.com/david-yz-liu/memory-viz)]*
   - [January 2027, April 2027]
 
-- **[RBC](https://www.rbc.com/)** | *Summer Associate, Leveraged Finance*
+- **[RBC](https://www.rbc.com/)** | *[Summer Associate, Leveraged Finance]*
   - [May 2026, August 2026]
 
 ## `Leadership & Athletics`
