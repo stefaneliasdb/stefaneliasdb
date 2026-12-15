@@ -4,7 +4,7 @@
 
 ## `Education`
 
-- **[University of Toronto](https://www.utoronto.ca/)**: Honours B.Sc., Mathematics
+- **[University of Toronto](https://www.utoronto.ca/)**: Honours Bachelor of Science, Mathematics
   - Academic All-Canadian
   - Icelandic Mathematical Society Award
   - $8,000 Entrance Scholarship
@@ -14,17 +14,17 @@
 - **[University of Toronto — Department of Computer Science](https://web.cs.toronto.edu/)** | *[Incoming Software Developer, [MemoryViz](https://github.com/david-yz-liu/memory-viz)]*
   - [January 2027, April 2027]
 
-- **[RBC](https://www.rbc.com/)** | *[Summer Associate, Leveraged Finance]*
+- **[Royal Bank of Canada](https://www.rbc.com/)** | *[Summer Associate, Leveraged Finance]*
   - [May 2026, August 2026]
 
 ## `Leadership & Athletics`
 
-- **University of Toronto Mathematics Union** | *Vice President*
+- **University of Toronto Mathematics Union** | *[Vice President]*
   - UofT's largest course union
   - Course union of the year (2025-26)
-- **[World Aquatics Swimming World Cup](https://www.worldaquatics.com/athletes/1226508/stefan-elias-davidsson)** | *Competitor*
+- **[World Aquatics Swimming World Cup](https://www.worldaquatics.com/athletes/1226508/stefan-elias-davidsson)** | *[Competitor]*
   - October 2025 · 50m, 100m & 200m Freestyle
-- **[University of Toronto Varsity Blues](https://varsityblues.ca/)** | *Former Varsity Swimmer*
+- **[University of Toronto Varsity Blues](https://varsityblues.ca/signingday/swimming/swim/47/)** | *[Former Varsity Swimmer]*
 
 ## `Tools`
 
