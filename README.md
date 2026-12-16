@@ -5,9 +5,6 @@
 ## `Education`
 
 - **[University of Toronto](https://www.utoronto.ca/)**: Honours Bachelor of Science, Mathematics
-  - Academic All-Canadian
-  - Icelandic Mathematical Society Award
-  - $8,000 Entrance Scholarship
 
 ## `Experience`
 
@@ -16,6 +13,19 @@
 
 - **[Royal Bank of Canada](https://www.rbc.com/)** | *[Summer Associate, Leveraged Finance]*
   - [May 2026, August 2026]
+
+## Honours & Awards
+- Academic All-Canadian
+- Icelandic Mathematical Society Award
+- Mike Fieldus Spirit Award
+  - Recognizes exceptional team spirit, leadership, and dedication among Varsity Blues student-athletes.
+- Varsity Blues Swim Award of Merit
+- Guinness Scholarship
+- New College Open Admission Scholarship
+- James A. Priestley Admission Scholarship
+- Valedictorian — Southern Comprehensive College Iceland
+  - Graduated with an average of 9.72/10.00
+  - The second highest in the school's history
 
 ## `Leadership & Athletics`
 
