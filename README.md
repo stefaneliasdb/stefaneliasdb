@@ -14,7 +14,7 @@
 - **[Royal Bank of Canada](https://www.rbc.com/)** | *[Summer Associate, Leveraged Finance]*
   - [May 2026, August 2026]
 
-## Honours & Awards
+## `Honours & Awards`
 - Academic All-Canadian
 - Icelandic Mathematical Society Award
 - Mike Fieldus Spirit Award
