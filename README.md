@@ -5,6 +5,7 @@
 ## `Education`
 
 - **[University of Toronto](https://www.utoronto.ca/)**: Honours Bachelor of Science, Mathematics
+- [September 2025, Present]
 
 ## `Experience`
 
